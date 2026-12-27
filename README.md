@@ -1,37 +1,9 @@
-# Hi, I'm Kritan Jaiswal 👋
+# Hi, I'm Kritan Jaiswal
 
-## About Me
+Data Engineer working with SQL, PySpark, Microsoft Fabric and Power BI. Previously an Associate Software Engineer at MAQ Software. Open to remote roles.
 
-- Associate Software Engineer at MAQ Software
-- Learning Spring Framework and Spring Boot
-- Interested in Backend Development
-- Strong foundation in Java and DSA
+## Tools
+SQL, Python, PySpark, Microsoft Fabric, Azure Synapse, Airflow, DuckDB, Power BI, DAX
 
-## Currently Learning
-
-- Spring Core
-- IoC Container
-- Dependency Injection
-- Spring Boot
-- REST APIs
-
-## Tech Stack
-
-- Java
-- Git
-- GitHub
-- SQL
-- Spring Framework (Learning)
-- Spring Boot (Learning)
-
-## Goals for 2026
-
-- Build 5 backend projects
-- Learn Spring Security
-- Learn Microservices
-- Become a Backend Engineer
-
-## Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/kritan-jaiswal/
-- GitHub: https://github.com/Kritanjaiswal
+## Contact
+[LinkedIn](https://www.linkedin.com/in/kritan-jaiswal/) | kritanjaiswal9998@gmail.com
